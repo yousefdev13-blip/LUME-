@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — FAQ</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="faq">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+  <div class="site-shell">
+    <main id="page-content" tabindex="-1" aria-live="polite">
+      <section class="section glass-card" aria-label="FAQ">
+        <div class="section-header row-between" style="margin-bottom: var(--space-4); align-items:center;">
+          <div>
+            <p class="eyebrow">Help</p>
+            <h1 class="section-title" style="margin:0; font-family:var(--font-display); font-size: var(--text-2xl);">FAQ</h1>
+          </div>
+          <a class="btn btn-secondary" href="contact-us.html">Contact</a>
+        </div>
+
+        <div class="stack" style="gap: var(--space-3);">
+          <details class="card" style="padding: var(--space-4); border-radius: var(--radius-xl);">
+            <summary style="cursor:pointer; font-weight:1000;">How do I choose the right size?</summary>
+            <p style="margin: var(--space-2) 0 0; color: var(--muted); font-weight:800;">Use the Size Guide for measurements, then select your preferred fit. If you’re between sizes, choose the size that matches your comfort preference.</p>
+          </details>
+
+          <details class="card" style="padding: var(--space-4); border-radius: var(--radius-xl);">
+            <summary style="cursor:pointer; font-weight:1000;">When will my order ship?</summary>
+            <p style="margin: var(--space-2) 0 0; color: var(--muted); font-weight:800;">Most orders ship within 1–2 business days. You’ll receive a tracking update as soon as it leaves our studio.</p>
+          </details>
+
+          <details class="card" style="padding: var(--space-4); border-radius: var(--radius-xl);">
+            <summary style="cursor:pointer; font-weight:1000;">What is your return policy?</summary>
+            <p style="margin: var(--space-2) 0 0; color: var(--muted); font-weight:800;">Returns are accepted on unworn items in original condition within the return window. Refer to Terms for full details.</p>
+          </details>
+
+          <details class="card" style="padding: var(--space-4); border-radius: var(--radius-xl);">
+            <summary style="cursor:pointer; font-weight:1000;">Do you offer coupons?</summary>
+            <p style="margin: var(--space-2) 0 0; color: var(--muted); font-weight:800;">Yes—subscribe for early access and check Coupons for limited-time codes.</p>
+          </details>
+
+          <div class="row" style="gap: var(--space-2); flex-wrap: wrap;">
+            <a class="btn btn-secondary" href="privacy-policy.html" style="flex:1; min-width: 220px;">Privacy</a>
+            <a class="btn btn-primary" href="terms-conditions.html" style="flex:1; min-width: 220px; justify-content:center;">Terms</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <span>© <span id="year"></span> LUME</span>
+      <span>Modern essentials • Egypt</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const bar = document.querySelector('.tab-bar');
+    if (bar) {
+      const mq = window.matchMedia('(max-width: 720px)');
+      const update = () => { bar.style.display = mq.matches ? 'flex' : 'none'; bar.style.gap = '0'; };
+      mq.addEventListener?.('change', update);
+      update();
+    }
+  </script>
+
+  <script src="./nav-more.js"></script>
+  <script src="./breadcrumbs.js"></script>
+
+  <nav class="tab-bar" aria-label="Bottom navigation">
+
+    <a class="tab-item" href="home.html" aria-label="Home"><span class="tab-icon" aria-hidden="true">⌂</span><span class="tab-label">Home</span></a>
+    <a class="tab-item" href="search.html" aria-label="Search"><span class="tab-icon" aria-hidden="true">⌕</span><span class="tab-label">Search</span></a>
+    <a class="tab-item" href="categories.html" aria-label="Categories"><span class="tab-icon" aria-hidden="true">⧉</span><span class="tab-label">Categories</span></a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist"><span class="tab-icon" aria-hidden="true">♡</span><span class="tab-label">Wishlist</span></a>
+    <a class="tab-item active" href="faq.html" aria-label="FAQ"><span class="tab-icon" aria-hidden="true">?</span><span class="tab-label">FAQ</span></a>
+  </nav>
+</body>
+</html>
+

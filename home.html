@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — Home</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+ <div class="site-shell">
+    <header class="site-header" role="banner">
+      <div class="brand" aria-label="LUME brand">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <div>
+          <div style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;letter-spacing:0.02em;">LUME</div>
+          <small>WEAR THE MOMENT</small>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+       
+       
+      </nav>
+
+      <div class="header-actions" aria-label="Header actions">
+        <button class="icon-button" type="button" aria-label="More" data-more-menu-trigger>
+          <span aria-hidden="true" style="font-weight:1000; font-size:1.15rem;">☰</span>
+        </button>
+
+        <a class="icon-button" href="cart.html" aria-label="Open bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12a1 1 0 0 1-1 1.1H6a1 1 0 0 1-1-1.1L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="badge" data-cart-badge>0</span>
+        </a>
+
+      
+
+      </div>
+    </header>
+
+  <main id="page-content" tabindex="-1" aria-live="polite">
+    <div class="empty-state" aria-label="Loading" role="status" style="min-height:240px; display:flex; align-items:center; justify-content:center;">
+      <div>
+        <p class="eyebrow" style="margin-bottom:6px;">Loading</p>
+        <p style="margin:0; color:var(--muted);">Please wait…</p>
+      </div>
+    </div>
+  </main>
+
+
+    
+     <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item active" href="home.html" aria-label="Home">
+      <span class="tab-icon" aria-hidden="true">⌂</span>
+      <span class="tab-label">Home</span>
+    </a>
+    <a class="tab-item" href="./about.html" aria-label="Search">
+      <span class="tab-icon" aria-hidden="true">#</span>
+      <span class="tab-label">about</span>
+    </a>
+    <a class="tab-item" href="categories.html" aria-label="Categories">
+      <span class="tab-icon" aria-hidden="true">⧉</span>
+      <span class="tab-label">Categories</span>
+    </a>
+   
+    <a class="tab-item" href="cart.html" aria-label="Bag">
+      <span class="tab-icon" aria-hidden="true">🛒</span>
+      <span class="tab-label">Cart</span>
+    </a>
+  </nav>
+  <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item" href="home.html" aria-label="Home"><span class="tab-icon" aria-hidden="true">⌂</span><span class="tab-label">Home</span></a>
+    <a class="tab-item" href="search.html" aria-label="Search"><span class="tab-icon" aria-hidden="true">⌕</span><span class="tab-label">Search</span></a>
+    <a class="tab-item" href="categories.html" aria-label="Categories"><span class="tab-icon" aria-hidden="true">⧉</span><span class="tab-label">Categories</span></a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist"><span class="tab-icon" aria-hidden="true">♡</span><span class="tab-label">Wishlist</span></a>
+    <a class="tab-item active" href="about.html" aria-label="About"><span class="tab-icon" aria-hidden="true">i</span><span class="tab-label">About</span></a>
+  </nav>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // show tab bar on small screens
+    const bar = document.querySelector('.tab-bar');
+    if (bar) {
+      const mq = window.matchMedia('(max-width: 720px)');
+      const update = () => { bar.style.display = mq.matches ? 'flex' : 'none'; bar.style.gap = '0'; };
+      mq.addEventListener?.('change', update);
+      update();
+    }
+  </script>
+
+
+  </div>
+
+  <script src="./index.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script src="./nav-more.js"></script>
+  <script src="./breadcrumbs.js"></script>
+</body>
+</html>
+
+ٍ

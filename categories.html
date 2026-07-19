@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — Categories</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="categories">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header" role="banner">
+      <div class="brand" aria-label="LUME brand">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <div>
+          <div style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;letter-spacing:0.02em;">LUME</div>
+          <small>WEAR THE MOMENT</small>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="home.html">Home</a>
+        <a class="nav-link" href="cart.html">Bag</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Header actions">
+        <button class="icon-button" type="button" aria-label="More" data-more-menu-trigger>
+          <span aria-hidden="true" style="font-weight:1000; font-size:1.15rem;">☰</span>
+        </button>
+
+        <a class="icon-button" href="cart.html" aria-label="Open bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12a1 1 0 0 1-1 1.1H6a1 1 0 0 1-1-1.1L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="badge" data-cart-badge>0</span>
+        </a>
+
+        <a class="icon-button" href="wishlist.html" aria-label="Open wishlist">
+          <span aria-hidden="true" style="font-weight:1000; font-size:1.15rem;">♡</span>
+          <span class="badge" data-wishlist-badge>0</span>
+        </a>
+        
+      </div>
+    </header>
+
+  <div class="site-shell">
+    <main id="page-content" tabindex="-1" aria-live="polite">
+      <section class="section" aria-labelledby="cat-title">
+        <div class="section-header row-between">
+          <div>
+            <p class="eyebrow">Shop by category</p>
+            <h1 class="section-title" id="cat-title" style="font-size: var(--text-2xl);">Explore collections</h1>
+          </div>
+          <a class="btn btn-secondary" href="home.html" aria-label="Back to home">Home</a>
+        </div>
+
+        <div class="product-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;">
+          <a class="product-card" href="product-list.html?cat=Women" aria-label="Women">
+            <div class="product-media">
+              <img loading="lazy" alt="Women fashion" src="https://images.unsplash.com/photo-1520975682038-5ff2d57cbf44?auto=format&fit=crop&w=900&q=80" />
+              <span class="product-wishlist" aria-hidden="true">›</span>
+            </div>
+            <div class="product-body">
+              <span class="tag">WOMEN</span>
+              <h3 class="product-title" style="margin:0; font-size:1rem;">Tailored essentials</h3>
+              <p class="muted" style="margin:0; font-size:0.86rem;">Dresses, coats, separates</p>
+            </div>
+          </a>
+
+          <a class="product-card" href="product-list.html?cat=Shoes" aria-label="Shoes">
+            <div class="product-media">
+              <img loading="lazy" alt="Shoes" src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80" />
+              <span class="product-wishlist" aria-hidden="true">›</span>
+            </div>
+            <div class="product-body">
+              <span class="tag">SHOES</span>
+              <h3 class="product-title" style="margin:0; font-size:1rem;">Clean lines</h3>
+              <p class="muted" style="margin:0; font-size:0.86rem;">Boots, loafers, sneakers</p>
+            </div>
+          </a>
+
+          <a class="product-card" href="product-list.html?cat=Accessories" aria-label="Accessories">
+            <div class="product-media">
+              <img loading="lazy" alt="Accessories" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" />
+              <span class="product-wishlist" aria-hidden="true">›</span>
+            </div>
+            <div class="product-body">
+              <span class="tag">ACCESSORIES</span>
+              <h3 class="product-title" style="margin:0; font-size:1rem;">Finishing touches</h3>
+              <p class="muted" style="margin:0; font-size:0.86rem;">Scarves, belts, bags</p>
+            </div>
+          </a>
+
+          <a class="product-card" href="product-list.html?cat=Sale" aria-label="Sale">
+            <div class="product-media">
+              <img loading="lazy" alt="Sale" src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=900&q=80" />
+              <span class="product-wishlist" aria-hidden="true">›</span>
+            </div>
+            <div class="product-body">
+              <span class="tag">SALE</span>
+              <h3 class="product-title" style="margin:0; font-size:1rem;">Luxury at less</h3>
+              <p class="muted" style="margin:0; font-size:0.86rem;">Limited seasonal offers</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared premium footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo" aria-hidden="true">L</div>
+          <div>
+            <div class="footer-brand-name">LUME</div>
+            <div class="footer-brand-sub">WEAR THE MOMENT</div>
+          </div>
+        </div>
+
+        <div class="footer-grid" aria-label="Footer quick links">
+          <div class="footer-col">
+            <div class="footer-col-title">Shop</div>
+            <a class="footer-link" href="home.html">Home</a>
+            <a class="footer-link" href="categories.html">Categories</a>
+            <a class="footer-link" href="product-list.html?tab=new">New Arrivals</a>
+            <a class="footer-link" href="product-list.html?tab=best">Best Sellers</a>
+            <a class="footer-link" href="product-list.html?tab=sale">Sale</a>
+            <a class="footer-link" href="product-list.html?tab=trending">Trending</a>
+            <a class="footer-link" href="product-list.html?tab=featured">Featured Products</a>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-col-title">Account</div>
+            <a class="footer-link" href="search.html">Search</a>
+            <a class="footer-link" href="wishlist.html">Wishlist</a>
+            <a class="footer-link" href="cart.html">Cart</a>
+            <a class="footer-link" href="checkout.html">Checkout</a>
+            <a class="footer-link" href="order-history.html">Orders</a>
+            <a class="footer-link" href="order-tracking.html">Order Tracking</a>
+            <a class="footer-link" href="profile.html">Profile</a>
+            <a class="footer-link" href="notifications.html">Notifications</a>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-col-title">Offers</div>
+            <a class="footer-link" href="offers.html">Offers</a>
+            <a class="footer-link" href="coupons.html">Coupons</a>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-col-title">Support</div>
+            <a class="footer-link" href="contact-us.html">Contact Us</a>
+            <a class="footer-link" href="about.html">About</a>
+            <a class="footer-link" href="faq.html">FAQ</a>
+            <a class="footer-link" href="privacy-policy.html">Privacy Policy</a>
+            <a class="footer-link" href="terms-conditions.html">Terms &amp; Conditions</a>
+          </div>
+        </div>
+
+        <div class="footer-meta">
+          <span>© <span id="year"></span> LUME</span>
+          <span>Modern essentials • Egypt</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item active" href="home.html" aria-label="Home">
+      <span class="tab-icon" aria-hidden="true">⌂</span>
+      <span class="tab-label">Home</span>
+    </a>
+    <a class="tab-item" href="search.html" aria-label="Search">
+      <span class="tab-icon" aria-hidden="true">⌕</span>
+      <span class="tab-label">Search</span>
+    </a>
+    <a class="tab-item" href="categories.html" aria-label="Categories">
+      <span class="tab-icon" aria-hidden="true">⧉</span>
+      <span class="tab-label">Categories</span>
+    </a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist">
+      <span class="tab-icon" aria-hidden="true">♡</span>
+      <span class="tab-label">Wishlist</span>
+    </a>
+    <a class="tab-item" href="cart.html" aria-label="Bag">
+      <span class="tab-icon" aria-hidden="true">⎔</span>
+      <span class="tab-label">Bag</span>
+    </a>
+  </nav>
+  <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item" href="home.html" aria-label="Home"><span class="tab-icon" aria-hidden="true">⌂</span><span class="tab-label">Home</span></a>
+    <a class="tab-item" href="search.html" aria-label="Search"><span class="tab-icon" aria-hidden="true">⌕</span><span class="tab-label">Search</span></a>
+    <a class="tab-item" href="categories.html" aria-label="Categories"><span class="tab-icon" aria-hidden="true">⧉</span><span class="tab-label">Categories</span></a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist"><span class="tab-icon" aria-hidden="true">♡</span><span class="tab-label">Wishlist</span></a>
+    <a class="tab-item active" href="about.html" aria-label="About"><span class="tab-icon" aria-hidden="true">i</span><span class="tab-label">About</span></a>
+  </nav>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // show tab bar on small screens
+    const bar = document.querySelector('.tab-bar');
+    if (bar) {
+      const mq = window.matchMedia('(max-width: 720px)');
+      const update = () => { bar.style.display = mq.matches ? 'flex' : 'none'; bar.style.gap = '0'; };
+      mq.addEventListener?.('change', update);
+      update();
+    }
+  </script>
+
+  <script src="./nav-more.js"></script>
+  <script src="./breadcrumbs.js"></script>
+</body>
+</html>
+
+

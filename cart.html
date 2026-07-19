@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — Cart</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="cart">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+  <div class="site-shell">
+    <header class="site-header" role="banner">
+      <div class="brand" aria-label="LUME brand">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <div>
+          <div style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;letter-spacing:0.02em;">LUME</div>
+          <small>WEAR THE MOMENT</small>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="home.html">Home</a>
+        <a class="nav-link active" href="cart.html">Bag</a>
+        <a class="nav-link" href="qr loyalty.html">Loyalty</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Header actions">
+        <a class="icon-button" href="cart.html" aria-label="Open cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12a1 1 0 0 1-1 1.1H6a1 1 0 0 1-1-1.1L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="badge" data-cart-badge>0</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="page-content" tabindex="-1" aria-live="polite"></main>
+
+    <div id="footer-root" data-footer-inject></div>
+
+  </div>
+
+
+  <script src="./index.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const bar = document.querySelector('.tab-bar');
+  </script>
+
+  <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item" href="home.html" aria-label="Home"><span class="tab-icon" aria-hidden="true">⌂</span><span class="tab-label">Home</span></a>
+    <a class="tab-item" href="search.html" aria-label="Search"><span class="tab-icon" aria-hidden="true">⌕</span><span class="tab-label">Search</span></a>
+    <a class="tab-item" href="categories.html" aria-label="Categories"><span class="tab-icon" aria-hidden="true">⧉</span><span class="tab-label">Categories</span></a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist"><span class="tab-icon" aria-hidden="true">♡</span><span class="tab-label">Wishlist</span></a>
+    <a class="tab-item active" href="cart.html" aria-label="Bag"><span class="tab-icon" aria-hidden="true">⎔</span><span class="tab-label">Bag</span></a>
+  </nav>
+
+  <script>
+    const bar2 = document.querySelector('.tab-bar');
+    if (bar2) {
+      const mq = window.matchMedia('(max-width: 720px)');
+      const update = () => { bar2.style.display = mq.matches ? 'flex' : 'none'; bar2.style.gap = '0'; };
+      mq.addEventListener?.('change', update);
+      update();
+    }
+  </script>
+
+  <script src="./nav-more.js"></script>
+  <script src="./breadcrumbs.js"></script>
+</body>
+</html>
+
+
+

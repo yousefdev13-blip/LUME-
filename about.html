@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — About</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+  <div class="site-shell">
+    <main id="page-content" tabindex="-1" aria-live="polite">
+      <section class="section glass-card" aria-label="About">
+        <div class="section-header row-between" style="margin-bottom: var(--space-4);">
+          <div>
+            <p class="eyebrow">LUME</p>
+            <h1 class="section-title" style="margin:0; font-family:var(--font-display); font-size: var(--text-2xl);">About the brand</h1>
+          </div>
+          <a class="btn btn-secondary" href="home.html">Home</a>
+        </div>
+
+        <div class="stack" style="gap: var(--space-3);">
+          <div class="card" style="padding: var(--space-4); border-radius: var(--radius-xl);">
+            <p style="margin:0; font-weight:1000; font-family:var(--font-display); font-size: var(--text-xl);">Modern essentials, refined with quiet luxury.</p>
+            <p style="margin: var(--space-2) 0 0; color: var(--muted); font-weight:800;">LUME is designed for everyday confidence—clean silhouettes, elevated textures, and a palette inspired by night sky, cream light, and gold accents.</p>
+          </div>
+
+          <div class="card" style="padding: var(--space-4); border-radius: var(--radius-xl);">
+            <p class="eyebrow" style="margin:0 0 var(--space-2);">Our principles</p>
+            <ul style="margin:0; padding:0; list-style:none; display:grid; gap: var(--space-2); color: var(--muted); font-weight:800;">
+              <li class="row" style="gap: 10px;"><span style="color: var(--accent); font-weight:1000;">•</span> Minimal design with maximal comfort.</li>
+              <li class="row" style="gap: 10px;"><span style="color: var(--accent); font-weight:1000;">•</span> Thoughtful details—every seam, every finish.</li>
+              <li class="row" style="gap: 10px;"><span style="color: var(--accent); font-weight:1000;">•</span> Curated drops with fast, careful delivery.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card" style="padding: var(--space-4);">
+            <p class="eyebrow" style="margin-bottom: var(--space-2);">Contact</p>
+            <p style="margin:0; color: var(--muted); font-weight:800;">Questions about sizing, orders, or styling? We’re here.</p>
+            <div class="row" style="gap: var(--space-2); flex-wrap:wrap; margin-top: var(--space-3);">
+              <a class="btn btn-primary" href="contact-us.html" style="flex:1; min-width:220px; justify-content:center;">Contact us</a>
+              <a class="btn btn-secondary" href="faq.html" style="flex:1; min-width:220px;">FAQ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <span>© <span id="year"></span> LUME</span>
+      <span>Modern essentials • Egypt</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const bar = document.querySelector('.tab-bar');
+    if (bar) {
+      const mq = window.matchMedia('(max-width: 720px)');
+      const update = () => { bar.style.display = mq.matches ? 'flex' : 'none'; bar.style.gap = '0'; };
+      mq.addEventListener?.('change', update);
+      update();
+    }
+  </script>
+
+  <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item" href="home.html" aria-label="Home"><span class="tab-icon" aria-hidden="true">⌂</span><span class="tab-label">Home</span></a>
+    <a class="tab-item" href="search.html" aria-label="Search"><span class="tab-icon" aria-hidden="true">⌕</span><span class="tab-label">Search</span></a>
+    <a class="tab-item" href="categories.html" aria-label="Categories"><span class="tab-icon" aria-hidden="true">⧉</span><span class="tab-label">Categories</span></a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist"><span class="tab-icon" aria-hidden="true">♡</span><span class="tab-label">Wishlist</span></a>
+    <a class="tab-item active" href="about.html" aria-label="About"><span class="tab-icon" aria-hidden="true">i</span><span class="tab-label">About</span></a>
+  </nav>
+</body>
+</html>
+

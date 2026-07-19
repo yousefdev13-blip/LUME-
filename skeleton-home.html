@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — Loading</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="loading">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+  <div class="site-shell">
+    <header class="site-header" role="banner">
+      <div class="brand" aria-label="LUME brand">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <div>
+          <div style="font-family:var(--font-display);font-size:1.25rem;font-weight:800;letter-spacing:0.02em;">LUME</div>
+          <small>WEAR THE MOMENT</small>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="home.html">Home</a>
+        <a class="nav-link" href="cart.html">Bag</a>
+        <a class="nav-link" href="qr loyalty.html">Loyalty</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Header actions">
+        <a class="icon-button" href="cart.html" aria-label="Open cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1 12a1 1 0 0 1-1 1.1H6a1 1 0 0 1-1-1.1L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="badge" data-cart-badge>0</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="page-content" tabindex="-1" aria-live="polite">
+      <section class="section glass-card" aria-label="Loading skeletons">
+        <div class="stack">
+          <div class="row-between">
+            <div>
+              <p class="eyebrow">LUME Studio</p>
+              <div style="height:10px; width:180px; border-radius:999px; background:rgba(231,223,211,0.9);"></div>
+            </div>
+            <div style="height:38px; width:110px; border-radius:999px; background:rgba(231,223,211,0.9);"></div>
+          </div>
+
+          <div class="skeleton" style="height:220px;"></div>
+
+          <div class="product-grid">
+            <div class="skeleton" style="height:320px;"></div>
+            <div class="skeleton" style="height:320px;"></div>
+            <div class="skeleton" style="height:320px;"></div>
+            <div class="skeleton" style="height:320px;"></div>
+          </div>
+        </div>
+      </section>
+
+      <script src="./index.js"></script>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <span>© <span id="year"></span> LUME</span>
+      <span>Modern essentials • Egypt</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setTimeout(() => {
+      window.location.href = 'home.html';
+    }, 1300);
+  </script>
+</body>
+</html>
+

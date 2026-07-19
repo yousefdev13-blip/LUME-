@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUME — Payment Method</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body data-page="payment">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+  <div class="site-shell">
+    <main id="page-content" tabindex="-1" aria-live="polite">
+      <section class="section glass-card" aria-label="Payment">
+        <div class="section-header row-between" style="margin-bottom: var(--space-4);">
+          <div>
+            <p class="eyebrow">Payment</p>
+            <h1 class="section-title" style="margin:0; font-family:var(--font-display); font-size: var(--text-2xl);">Choose payment method</h1>
+          </div>
+          <a class="btn btn-secondary" href="shipping-address.html">Back</a>
+        </div>
+
+        <div class="stack" style="gap: var(--space-3);">
+          <button type="button" class="card" style="padding: var(--space-4); border-radius: var(--radius-xl); text-align:start; cursor:pointer; border: 1px solid rgba(180,138,59,0.25); background: rgba(255,255,255,0.35); backdrop-filter: blur(var(--glass-blur));">
+            <div class="row-between">
+              <div>
+                <p class="eyebrow" style="margin:0 0 10px;">Card</p>
+                <h2 style="margin:0; font-family:var(--font-display); font-size: var(--text-xl);">Visa ending 4821</h2>
+                <p style="margin: 8px 0 0; color: var(--muted); font-weight:700; font-size: var(--text-sm);">Fast, secure and encrypted</p>
+              </div>
+              <span style="font-weight:900; color: var(--accent);">✓</span>
+            </div>
+          </button>
+
+          <button type="button" class="card" style="padding: var(--space-4); border-radius: var(--radius-xl); text-align:start; cursor:pointer;">
+            <div class="row-between">
+              <div>
+                <p class="eyebrow" style="margin:0 0 10px;">Bank Transfer</p>
+                <h2 style="margin:0; font-family:var(--font-display); font-size: var(--text-xl);">Pay by transfer</h2>
+                <p style="margin: 8px 0 0; color: var(--muted); font-weight:700; font-size: var(--text-sm);">Receive confirmation instantly</p>
+              </div>
+              <span style="font-weight:900; color: var(--muted);">○</span>
+            </div>
+          </button>
+
+          <div class="glass-card" style="padding: var(--space-4);">
+            <p class="eyebrow" style="margin-bottom: var(--space-2);">Secure note</p>
+            <p style="margin:0; color: var(--muted); font-weight:700;">Never share your card details via message. LUME payments are processed with encrypted tokens.</p>
+          </div>
+
+          <div class="row" style="gap: var(--space-2); flex-wrap: wrap;">
+            <a class="btn btn-secondary" href="shipping-address.html" style="flex:1; min-width:220px;">Back</a>
+            <a class="btn btn-primary" href="order-summary.html" style="flex:1; min-width:220px; justify-content:center;">Continue to summary</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <span>© <span id="year"></span> LUME</span>
+      <span>Modern essentials • Egypt</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const bar = document.querySelector('.tab-bar');
+    if (bar) {
+      const mq = window.matchMedia('(max-width: 720px)');
+      const update = () => { bar.style.display = mq.matches ? 'flex' : 'none'; bar.style.gap = '0'; };
+      mq.addEventListener?.('change', update);
+      update();
+    }
+  </script>
+
+  <nav class="tab-bar" aria-label="Bottom navigation">
+    <a class="tab-item" href="home.html" aria-label="Home"><span class="tab-icon" aria-hidden="true">⌂</span><span class="tab-label">Home</span></a>
+    <a class="tab-item" href="search.html" aria-label="Search"><span class="tab-icon" aria-hidden="true">⌕</span><span class="tab-label">Search</span></a>
+    <a class="tab-item" href="categories.html" aria-label="Categories"><span class="tab-icon" aria-hidden="true">⧉</span><span class="tab-label">Categories</span></a>
+    <a class="tab-item" href="wishlist.html" aria-label="Wishlist"><span class="tab-icon" aria-hidden="true">♡</span><span class="tab-label">Wishlist</span></a>
+    <a class="tab-item active" href="payment.html" aria-label="Payment"><span class="tab-icon" aria-hidden="true">¤</span><span class="tab-label">Pay</span></a>
+  </nav>
+
+  <script src="./nav-more.js"></script>
+  <script src="./breadcrumbs.js"></script>
+</body>
+</html>
+
+
+
